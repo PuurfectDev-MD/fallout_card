@@ -1,0 +1,13 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+BT1,BatteryHolder_MYOUNG_BS-07-A1BJ001_CR2032,1,Battery_Cell,
+C1,C_Disc_D5.1mm_W3.2mm_P5.00mm,1,10nf,
+C2,C_Radial_D5.0mm_H5.0mm_P2.00mm,1,10uf,
+"D1, D10, D2, D3, D4, D5, D6, D7, D8, D9",0603,10,LED,
+P1,USB_C_Receptacle_GCT_USB4135-GF-A_6P_TopMnt_Horizontal,1,USB_C_Plug_USB2.0,
+Q2,TO-92L_Inline,1,PNP,
+"R1, R2",R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal,2,5.1k,
+"R10, R11, R12, R13, R4, R5, R6, R7, R8, R9",R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal,10,330,
+R3,R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal,1,5k,
+RV1,Potentiometer_Bourns_3386W_Horizontal,1,R_Potentiometer,
+U1,DIP-8_W7.62mm,1,NA555P,
+U2,DIP-16_W7.62mm_Socket_LongPads,1,4017,
